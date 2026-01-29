@@ -1,1 +1,6 @@
-# requirements.txt
+fastapi
+uvicorn
+google-generativeai
+beautifulsoup4
+requests
+python-dotenv
