@@ -1,6 +1,6 @@
+google-generativeai>=0.3.0
 fastapi
 uvicorn
-google-generativeai
-beautifulsoup4
 requests
+beautifulsoup4
 python-dotenv
